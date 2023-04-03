@@ -1,0 +1,14 @@
+name: story-forge
+
+services:
+  story-forge:
+    container_name: story-forge
+    image: ghcr.io/user/story-forge:latest
+    restart: always
+    ports:
+      - 6001:6001
+    volumes:
+      - story-forge-save:/app/save
+
+volumes:
+  story-forge-save:
