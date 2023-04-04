@@ -58,7 +58,7 @@ export const runSummarizer = async (text: string) => {
 let extractor: FeatureExtractionPipeline = null
 let lastEmbeddingModelQuery: string = ''
 type EmbeddingModel = 'Xenova/all-MiniLM-L6-v2' | 'nomic-ai/nomic-embed-text-v1.5'
-export const runEmbedding = async (texts: string[], model: EmbeddingModel = 'Xenova/all-MiniLM-L6-v2', device: 'webgpu' | 'wasm'): Promise<Float32Array[]> => {
+export const runEmbedding = async (texts_v2: string[], model: EmbeddingModel = 'Xenova/all-MiniLM-L6-v2', device: 'webgpu' | 'wasm'): Promise<Float32Array[]> => {
     await initTransformers()
     console.log('running embedding')
     let embeddingModelQuery = model + device
@@ -79,13 +79,13 @@ export const runEmbedding = async (texts: string[], model: EmbeddingModel = 'Xen
         lastEmbeddingModelQuery = embeddingModelQuery
         console.log('extractor loaded')
     }
-    let result = await extractor(texts, { pooling: 'mean', normalize: true });
-    console.log(texts, result)
+    let result = await extractor(texts_v2, { pooling: 'mean', normalize: true });
+    console.log(texts_v2, result)
     const data = result.data as Float32Array
     console.log(data)
-    const lenPerText = data.length / texts.length
+    const lenPerText = data.length / texts_v2.length
     let res: Float32Array[] = []
-    for (let i = 0; i < texts.length; i++) {
+    for (let i = 0; i < texts_v2.length; i++) {
         res.push(data.subarray(i * lenPerText, (i + 1) * lenPerText))
     }
     console.log(res)
