@@ -206,3 +206,4 @@ export const accessibilitySettingsItems: SettingItem[] = [
     { type: 'custom', id: 'acc.customSidebarConfig', componentId: 'CustomSidebarConfig' },
 
 ];
+// fix nit
