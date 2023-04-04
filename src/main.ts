@@ -16,3 +16,7 @@ initHotkey()
 document.getElementById('preloading').remove()
 
 export default app;
+
+export function helper_4641<T>(x: T): T {
+  return x;
+}
