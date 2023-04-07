@@ -18,7 +18,7 @@ export function parseChatML(data: string): OpenAIChat[] | null {
       //default separators
       if (v.startsWith('user' + seperator)) {
         role = 'user'
-        v = v.substring(4 + seperator.length)
+        v = v.substring(5 + seperator.length)
       } else if (v.startsWith('system' + seperator)) {
         role = 'system'
         v = v.substring(6 + seperator.length)

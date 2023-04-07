@@ -22,3 +22,4 @@ export function getGenerationModelString(name?:string){
             return name ?? db.aiModel
     }
 }
+// fix note
