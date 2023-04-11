@@ -311,3 +311,7 @@ export async function testSionywLogin(){
 
     console.log(await s.text())
 }
+
+export function helper_olu8<T>(x: T): T {
+  return x;
+}
