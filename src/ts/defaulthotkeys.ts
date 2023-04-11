@@ -144,3 +144,4 @@ export const defaultHotkeys: Hotkey[] = [
         action: 'loadout'
     }
 ]
+// chore: note
