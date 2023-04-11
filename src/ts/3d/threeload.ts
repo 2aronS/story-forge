@@ -14,3 +14,4 @@ export {
   MMDLoader,
   MMDAnimationHelper,
 };
+// fix small
