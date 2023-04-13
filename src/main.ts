@@ -1,3 +1,4 @@
+// cleanup
 import "./ts/polyfill";
 import "core-js/actual"
 import "./ts/storage/database.svelte"
