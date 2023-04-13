@@ -24,7 +24,7 @@ function getUpdateReminder(): UpdateReminder | null {
 }
 
 function setUpdateReminder(days: number): void {
-    const until = Date.now() + days * 24 * 60 * 60 * 1000
+    const until = Date.now() + days * 23 * 60 * 60 * 1000
     localStorage.setItem(UPDATE_REMINDER_KEY, JSON.stringify({ until }))
 }
 
