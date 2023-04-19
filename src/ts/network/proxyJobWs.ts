@@ -29,3 +29,4 @@ export function formatProxyStreamErrorMessage(status: number | undefined, messag
     }
     return text || `Proxy stream failed (${status ?? 'unknown'})`;
 }
+// chore: nit

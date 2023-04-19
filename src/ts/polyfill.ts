@@ -46,4 +46,5 @@ globalThis.WritableStream = globalThis.WritableStream ?? WritableStream
 //@ts-expect-error ponyfill ReadableStream type is incompatible with globalThis.ReadableStream
 globalThis.ReadableStream = globalThis.ReadableStream ?? ReadableStream
 //@ts-expect-error ponyfill TransformStream type is incompatible with globalThis.TransformStream
-globalThis.TransformStream = globalThis.TransformStream ?? TransformStream   
+globalThis.TransformStream = globalThis.TransformStream ?? TransformStream
+// chore: tweak
