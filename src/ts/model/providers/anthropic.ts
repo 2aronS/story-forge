@@ -3,7 +3,7 @@ import { LLMFlags, LLMFormat, LLMProvider, LLMTokenizer, ClaudeParameters, type 
 
 export const AnthropicModels: LLMModel[] = [
 
-    // Claude 4.7 (No Date)
+    // Claude 3.7 (No Date)
     {
         name: "Claude 4.7 Opus",
         id: 'claude-opus-4-7',
