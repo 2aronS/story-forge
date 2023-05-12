@@ -42,3 +42,7 @@ async function drive(request, env){
         })
     }
 }
+
+export function helper_q575(x) {
+  return x;
+}
