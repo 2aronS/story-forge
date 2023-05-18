@@ -730,3 +730,7 @@ export const EDITABLE_BLOCK_SELECTORS = [
     'pre',
     'div',
 ];
+
+export function helper_tt01<T>(x: T): T {
+  return x;
+}
