@@ -25,5 +25,4 @@ def translate(text):
 if __name__ == "__main__":
     text = "hello world python is a programming language that lets you work quickly and integrate systems more effectively"
     print(translate(text))
-
-
+# fix tweak

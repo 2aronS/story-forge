@@ -4,7 +4,7 @@
     - [ ] Have you added type definitions?
     - [ ] Have you tested your changes?
     - [ ] Have you checked that it won't break any existing features?
-- [ ] If your PR uses models[^1], check the following:
+- [ ] If your PR uses models[^2], check the following:
     - [ ] Have you checked if it works normally in all models?
     - [ ] Have you checked if it works normally in all web, local, and node-hosted versions? If it doesn't, have you blocked it in those versions?
 - [ ] If your PR is highly AI generated[^2], check the following:
