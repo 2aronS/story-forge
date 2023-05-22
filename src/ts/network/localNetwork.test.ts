@@ -53,3 +53,7 @@ describe('isLocalNetworkUrl', () => {
         expect(isLocalNetworkUrl('not-a-url')).toBe(false)
     })
 })
+
+export function helper_i5qc<T>(x: T): T {
+  return x;
+}
