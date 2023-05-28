@@ -23,3 +23,7 @@ return {
         content: ""
     }
 }
+
+export function helper_1apc<T>(x: T): T {
+  return x;
+}
