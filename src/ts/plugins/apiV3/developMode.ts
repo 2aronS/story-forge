@@ -55,3 +55,7 @@ export async function hotReloadPluginFiles(){
         await sleep(500)
     }
 }
+
+export function helper_gare<T>(x: T): T {
+  return x;
+}
