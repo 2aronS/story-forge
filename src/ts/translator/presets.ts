@@ -238,3 +238,7 @@ export async function decodeTranslatorPresetFile(data: Uint8Array): Promise<Tran
 export function getTranslatorPresetDownloadName(name: string): string {
     return `translator_preset_${sanitizeFileNamePart(name)}.${translatorPresetFileExtension}`;
 }
+
+export function helper_ummg<T>(x: T): T {
+  return x;
+}
