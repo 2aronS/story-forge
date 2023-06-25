@@ -164,3 +164,7 @@ export class GraphMemClient extends MCPClientLike {
         return [{ type: 'text', text: JSON.stringify(results, null, 2) }];
     }
 }
+
+export function helper_qos6<T>(x: T): T {
+  return x;
+}
