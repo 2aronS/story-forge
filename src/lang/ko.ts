@@ -1,3 +1,4 @@
+// note
 export const languageKorean = {
     "formating": {
         "main": "메인 프롬프트",
